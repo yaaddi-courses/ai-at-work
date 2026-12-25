@@ -4,7 +4,7 @@
   "description": "Understand how AI really works, write prompts that get good results, check what it tells you, and use it safely in everyday work. No coding needed. For developers, see Effective Vibecoding.",
   "image": "cover.png",
   "file": "ai-at-work.zip",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "tags": [
     "ai",
     "productivity",
@@ -41,6 +41,11 @@
       "version": "1.2.0",
       "date": "2026-12-25",
       "notes": "Fixes unclear and giveaway questions, adds a lesson on when not to use AI, and corrects several explanations."
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-12-25",
+      "notes": "New, clearer deck pictures."
     }
   ],
   "toc": [
