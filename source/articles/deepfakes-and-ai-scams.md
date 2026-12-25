@@ -1,6 +1,6 @@
 # Deepfakes, cloned voices and AI-written scams
 
-**Covers:** Deepfake, Voice cloning, Phishing
+**Covers:** Deepfake, Voice cloning, Phishing, safe word
 
 ## Seeing and hearing are no longer proof {#overview}
 For most of history, a photo, a video or a familiar voice was good evidence. AI has weakened all three. Realistic fakes now take minutes to make, with free or cheap tools, and scammers use them to impersonate bosses, relatives and officials. So what can you do? The defence is a habit, not a piece of technology: confirm unusual requests in a second way before you act.
@@ -21,6 +21,9 @@ The classic scam is a call that sounds like a grandchild or a boss: "I am in tro
 Phishing is a scam message that pretends to come from someone you trust, to trick you into clicking a link or sharing private details. AI has made it harder to spot. The old signs, such as bad spelling and clumsy grammar, are less reliable now, because AI writes fluent text in any language and can tailor it using facts from your public profiles.
 
 Look at what the message asks for instead: urgency, a link to log in, a change of payment details or secrecy. Check the sender's address, and go to the website yourself instead of using the link.
+
+## Safe word {#safe-word}
+Pick something that cannot be guessed from your social media, and agree on it in person rather than in a message. If a caller asking for money or passwords cannot give it, hang up and call the person back on a number you already have. A caller who says there is no time to check is giving you a reason to check.
 
 ## A worked example {#example}
 You receive a voice message that sounds like your manager: "I am in a meeting and cannot talk. I need you to buy five 100-dollar gift cards for a client. Send me the codes right away." Let's go through it.

@@ -29,6 +29,7 @@ Trust and Verification,Checking Facts,Why open every citation?,3,Citation,Citati
 Trust and Verification,Checking Facts,What is grounding?,3,Grounding,Grounding,teach,161
 Trust and Verification,Bias,What is algorithmic bias?,3,Algorithmic bias,Algorithmic bias,teach,166
 Trust and Verification,When Not to Use AI,Why keep a human in the loop?,3,Human in the loop,Human in the loop,teach,171
+Trust and Verification,When Not to Use AI,When should you skip AI?,3,Decisions,,teach,411
 Trust and Verification,When Not to Use AI,Review: trusting AI output,3,Hallucination|Primary source|Citation|Grounding|Algorithmic bias|Human in the loop,,review,176
 Safe and Responsible Use,Privacy,What is personal information?,2,Personal information,Personally identifiable information,teach,186
 Safe and Responsible Use,Privacy,Which secrets stay out of chats?,2,Confidential information,Confidential information,teach,191
@@ -54,6 +55,7 @@ AI at Work,Brainstorming and Planning,Review: everyday work tasks,4,Draft|Summar
 AI at Work,Automation,Why reuse prompts as templates?,3,Prompt template,Prompt template,teach,306
 AI at Work,Automation,What is an AI assistant inside your apps?,3,AI assistant,AI assistant,teach,311
 AI at Work,Automation,What is an AI agent?,4,AI agent,AI agent,teach,316
+AI at Work,Automation,What is prompt injection?,4,Prompt injection,Prompt injection,teach,406
 Going Further,Choosing Tools,What is the difference between free and paid plans?,2,Free tier,Free tier,teach,321
 Going Further,Choosing Tools,How do you match a tool to a task?,3,Image generator,Image generator,teach,326
 Going Further,Your AI Workflow,How do you build a prompt library?,3,Prompt library|Workflow,Prompt library|Workflow,teach,331

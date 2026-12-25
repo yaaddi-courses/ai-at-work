@@ -1,6 +1,6 @@
 # Everyday work tasks: writing, meetings, learning and data
 
-**Covers:** Style sample, Transcript, Analogy, Data cleaning
+**Covers:** Style sample, Transcript, Analogy, Data cleaning, Spot-check
 
 ## Where AI saves time at work {#overview}
 Most useful work with AI is not dramatic. It is small tasks done faster: a first draft in your own voice, notes from a long meeting, an explanation of something unfamiliar, a messy table made tidy. In each case the pattern is the same. You give the AI good material, ask for a specific result, and then check it. Let's look at four such uses.
@@ -24,6 +24,9 @@ Treat analogies as a way in, not as the full truth. Every analogy breaks down so
 Data cleaning means fixing messy data, such as duplicates, typos and inconsistent formats, so that it is ready to be analyzed. A column with "NY", "New York" and "new york" counts the same city three times. Dates in different formats cannot be sorted.
 
 AI can suggest formulas, write a short script or propose consistent names. But it can also quietly change values or invent them. Work on a copy, test on a small sample, and compare the counts before and after.
+
+## Spot-check {#spot-check}
+A spot-check means checking a few of the results by hand, such as one row or one total. It is quick and catches many obvious errors, but not all of them. If one value is wrong, do not trust the rest. For pay, budgets or anything important, check every figure or the formula behind it.
 
 ## A worked example {#example}
 You have a customer list with inconsistent city names and want a clear count per city.

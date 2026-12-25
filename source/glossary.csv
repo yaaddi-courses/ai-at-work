@@ -18,7 +18,7 @@ Few-shot prompting,"Showing an AI a few examples of what you want inside your pr
 Output format,"The shape you want the answer in, such as a table, a bullet list, an email or numbered steps.",,96,writing-a-clear-prompt#output-format
 Constraint,"A rule you give an AI that limits its answer, such as a word limit or a list of things to avoid.",,101,writing-a-clear-prompt#constraint
 Iteration,"Improving an answer through several rounds of follow-up requests, rather than expecting a perfect result from the first prompt.",,106,examples-and-iteration#iteration
-Chain-of-thought prompting,"Asking an AI to work through a problem step by step before giving its final answer, which often makes the reasoning more accurate.",,111,examples-and-iteration#chain-of-thought-prompting
+Chain-of-thought prompting,"Asking an AI to work through a problem step by step before its final answer, which often helps. Some tools already do this on their own.",,111,examples-and-iteration#chain-of-thought-prompting
 Sycophancy,"When an AI agrees with you or flatters you instead of telling you the truth, especially if your question hints at the answer you want.",,122,when-ai-gets-it-wrong#sycophancy
 Hallucination,"When an AI states something false, like a made-up fact or source, in a confident and believable way.",,135,when-ai-gets-it-wrong#hallucination
 Primary source,"The original document or data behind a claim, such as a law, a study or an official page, instead of someone's summary of it.",,151,when-ai-gets-it-wrong#primary-source
@@ -45,6 +45,7 @@ Devil's advocate,Someone who argues against an idea on purpose to expose weak po
 Prompt template,"A reusable prompt with blanks that you fill in each time, saving you from rewriting the same instructions.",,306,assistants-agents-and-tools#prompt-template
 AI assistant,"An AI helper built into an app you already use, such as email or documents, that can draft, summarize or answer questions.",,311,assistants-agents-and-tools#ai-assistant
 AI agent,"An AI system that can plan and carry out several steps on its own, such as searching, writing and sending, to reach a goal.",,316,assistants-agents-and-tools#ai-agent
+Prompt injection,"Instructions planted in text an AI reads, such as a web page or email, that try to take over what it does.",,406,assistants-agents-and-tools#prompt-injection
 Free tier,"The no-cost version of an online service, usually with limits on how much you can use it or which features you get.",,321,assistants-agents-and-tools#free-tier
 Image generator,An AI tool that creates pictures from a written description you give it.,,326,assistants-agents-and-tools#image-generator
 Prompt library,"A saved collection of your best prompts and templates, organised so you can reuse them quickly.",,331,your-ai-workflow#prompt-library
@@ -55,8 +56,23 @@ LLM,Short for large language model: an AI trained on huge amounts of text so it 
 Chatbots,A program you talk to by typing or speaking; it replies in conversation. Modern ones are powered by large language models.,,19,how-chatbots-write#chatbot
 Tokens,"A small chunk of text, often a short word or part of a word, that an AI reads and writes one piece at a time.",,37,how-chatbots-write#token
 Prompts,"The instruction or question you type to an AI. The clearer and more complete it is, the better the answer you get.",,52,writing-a-clear-prompt#prompt
-Prompting,"The instruction or question you type to an AI. The clearer and more complete it is, the better the answer you get.",,52,writing-a-clear-prompt#prompting
+Prompting,"The skill of writing prompts so that the answer is what you wanted.",,52,writing-a-clear-prompt#prompting
 Tones,"The attitude of a piece of writing, such as formal, friendly or firm. You can tell an AI which tone to use.",,78,writing-a-clear-prompt#tone
 Citations,"A reference that says where a fact came from, such as a book, article or web link, so you can check it yourself.",,156,when-ai-gets-it-wrong#citation
 Style samples,A piece of your own writing that you paste into a prompt so the AI copies your voice and word choices.,,244,everyday-work-tasks#style-sample
 Transcripts,"A written, word-for-word record of a spoken meeting or call, which AI can turn into notes and summaries.",,254,everyday-work-tasks#transcript
+model,The trained program inside an AI tool. It takes your input and produces an output based on patterns it learned from data.,https://developers.google.com/machine-learning/glossary#model,12,what-ai-is#model
+models,The trained program inside an AI tool. It takes your input and produces an output based on patterns it learned from data.,https://developers.google.com/machine-learning/glossary#model,109,what-ai-is#model
+deep learning,A kind of machine learning that uses neural networks with many layers. It powers most of today's chatbots and image tools.,https://developers.google.com/machine-learning/glossary#deep-model,13,what-ai-is#deep-learning
+web search,A feature that lets an AI tool look up pages on the internet and use them in its answer.,https://en.wikipedia.org/wiki/Search_engine,161,when-ai-gets-it-wrong#web-search
+safe word,"A secret word agreed in advance by family or colleagues, used to check that an urgent caller is really who they say.",https://www.ic3.gov/PSA/2024/PSA241203,223,deepfakes-and-ai-scams#safe-word
+EU AI Act,A European Union law that sets rules for AI systems according to how much risk they carry.,https://artificialintelligenceact.eu/,207,privacy-and-workplace-rules#eu-ai-act
+GDPR,The General Data Protection Regulation: European Union law on how organisations may collect and use personal data.,https://gdpr.eu/what-is-gdpr/,186,privacy-and-workplace-rules#gdpr
+bias,"When an AI gives unfair or skewed results for some groups of people, usually because of patterns in the data it learned from.",,165,when-ai-gets-it-wrong#algorithmic-bias
+Few-shot,Short for few-shot prompting: showing the AI a few examples of what you want inside your prompt.,,90,examples-and-iteration#few-shot-prompting
+Zero-shot,"Short for zero-shot prompting: giving instructions only, with no examples of a good answer.",,90,examples-and-iteration#zero-shot-prompting
+Spot-check,"Checking a few results by hand, such as one row or a total. It catches some errors, not all.",,277,everyday-work-tasks#spot-check
+reasoning model,A model or mode that works through steps on its own before it replies.,,111,examples-and-iteration#chain-of-thought-prompting
+neural network,"A large set of adjustable numbers arranged in layers, tuned from examples.",,13,what-ai-is#deep-learning
+context rot,When a very long chat makes a model lose focus on details buried in it.,,42,how-chatbots-write#context-window
+leading question,"A question that hints at the answer you want, which can push an AI to agree.",,122,when-ai-gets-it-wrong#sycophancy

@@ -1,6 +1,6 @@
 # Privacy, workplace rules and who owns AI output
 
-**Covers:** Personally identifiable information, Confidential information, Data retention, Opt-out, Acceptable use policy, Copyright, Disclosure
+**Covers:** Personally identifiable information, Confidential information, Data retention, Opt-out, Acceptable use policy, Copyright, Disclosure, EU AI Act, GDPR
 
 ## What you type does not stay private by default {#overview}
 Typing into a chatbot feels like talking to a private assistant, but your words travel to a company's servers. What happens to them depends on the product, the plan and the settings. At work there is a second layer: your employer's rules, and the law about who owns what you create. In this article we cover both, so that you can use AI without leaking someone's data or breaking a rule.
@@ -24,15 +24,21 @@ Business and enterprise plans often promise shorter retention and no training on
 Many tools use your chats for training by default, and offer a setting in which you can say no. That setting is an opt-out. Find it in the privacy settings and turn it off if you want to keep your chats out of training. Remember that opting out of training does not delete what is already stored.
 
 ## Acceptable use policy {#acceptable-use-policy}
-Your employer or school may have written rules about what you may and may not do with certain tools. That is the acceptable use policy. For AI, it often says which tools are approved, what data may be entered, whether output may be used in customer work and when you must tell someone. Read it, and ask if it is unclear. "I did not know" is a weak defence.
+Your employer or school may have written rules about what you may and may not do with certain tools. That is the acceptable use policy. For AI, it often says which tools are approved, what data may be entered, whether output may be used in customer work and when you must tell someone. The EU AI Act also asks organisations that use AI to take measures that support their staff's AI literacy. Read your policy, take any training offered, and ask if anything is unclear. "I did not know" is a weak defence.
 
 ## Copyright {#copyright}
-Copyright is the legal right of a creator to control who may copy, share or sell their work. It affects AI in two ways. First, the training of models on copyrighted work is the subject of court cases in several countries. Second, the ownership of what an AI produces is unsettled. The US Copyright Office has said that material created entirely by AI, without human authorship, cannot be copyrighted, though a person's own creative choices in selecting and arranging it may be protected.
+Copyright is the legal right of a creator to control who may copy, share or sell their work. It affects AI in two ways. First, the training of models on copyrighted work is the subject of court cases in several countries. Second, protection for what an AI produces is limited. In 2025, the US Copyright Office clarified that writing prompts alone does not grant copyright over pure AI output, though a person's own creative edits, selection or arrangement can still be protected.
 
 In practice, do not ask AI to copy a living artist's style for commercial use without checking the rules, and do not assume you own the output exclusively.
 
 ## Disclosure {#disclosure}
-Telling people when AI helped create your work is called disclosure. Some workplaces, schools, journals and publishers require it, and some customers care. Even when it is not required, honesty protects your reputation. A short line is usually enough: "Drafted with AI and edited by me."
+Telling people when AI helped create your work is called disclosure. Some workplaces, schools, journals and publishers require it, and some customers care. In some regions, laws such as the EU AI Act also require disclosing when people are interacting with a chatbot or viewing deepfakes or other synthetic media. Even when it is not required, honesty protects your reputation. A short line is usually enough: "Drafted with AI and edited by me."
+
+## EU AI Act {#eu-ai-act}
+The Act came into force in 2024, and its duties start in stages over the following years. Some uses are banned, high-risk uses such as screening job applicants have strict requirements, and some others only need to be open about using AI. It can also apply to organisations outside the EU whose AI is used there.
+
+## GDPR {#gdpr}
+It has applied since 2018 and covers organisations inside the EU, as well as many outside it that serve people there. It asks for a lawful reason to use personal data and gives people rights, such as seeing what is held about them. Pasting a customer's details into an unapproved AI tool can break it.
 
 ## A worked example {#example}
 You want AI to help with a reply to a customer's complaint letter. Let's go through the checks.
@@ -57,5 +63,5 @@ A second slip is assuming that a paid personal plan is as private as a company p
 - Do not paste personal or confidential information into tools that your employer has not approved.
 - Check the retention policy and use the opt-out for training where available.
 - Follow your workplace's acceptable use policy.
-- Ownership of AI output is unsettled, so do not assume exclusive copyright.
-- Disclose AI help when required, and when honesty calls for it.
+- Prompts alone do not grant copyright over pure AI output, so do not assume exclusive ownership.
+- Disclose AI help when policies or laws require it, and when honesty calls for it.

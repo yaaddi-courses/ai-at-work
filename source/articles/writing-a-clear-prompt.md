@@ -8,9 +8,9 @@ An AI tool answers the request it receives, not the one in your head. A vague re
 ## Prompt {#prompt}
 Whatever you type to an AI is a prompt, and everything the tool does next is based on it. A useful prompt has four parts:
 
-1. **Task:** what you want done ("write", "summarize", "compare").
-2. **Context:** the background the AI cannot know ("this is for new customers who have never used the product").
-3. **Details:** the specifics that decide the result: the audience, the length, the key facts.
+1. **Role:** who the AI should act as ("a customer service writer").
+2. **Task:** what you want done ("write", "summarize", "compare").
+3. **Context:** the background the AI cannot know, such as the audience and the key facts.
 4. **Format:** what the answer should look like.
 
 The more complete the prompt, the less the AI must guess.
@@ -41,15 +41,15 @@ You need a message to customers about a delayed delivery. Let's compare two prom
 
 | Part | What you write |
 |---|---|
-| Persona | You are a customer service writer for a small online shop |
+| Role (persona) | You are a customer service writer for a small online shop |
 | Task | Write an email telling customers their order will arrive late |
 | Context | The delay is 3 days because of a supplier problem. We will give a 10 percent discount code |
-| Details | The reader is a regular customer who is not technical |
+| Context: reader | The reader is a regular customer who is not technical |
 | Tone | Apologetic, warm and honest, not defensive |
 | Output format | An email with a subject line, then three short paragraphs |
 | Constraints | Under 120 words. No jargon. Do not blame the supplier by name |
 
-The weak prompt has about 6 words and leaves the AI to invent the delay, the length and the tone. The strong prompt has about 90 words and fixes all of them. The extra words take a minute to write and often save two or three rounds of corrections.
+The weak prompt has about 6 words and leaves the AI to invent the delay, the length and the tone. The strong prompt has about 80 words and fixes all of them. The extra words take a minute to write and often save two or three rounds of corrections.
 
 Check the result against your constraints: count the words, check there is a subject line and make sure the discount appears. You, not the AI, are responsible for the final message.
 
@@ -57,7 +57,7 @@ Check the result against your constraints: count the words, check there is a sub
 A common slip is writing a very short prompt and then blaming the tool. The opposite is also a slip: a long, tangled prompt with conflicting rules. Keep each part clear and ordered, and put the most important instruction first.
 
 ## Key points {#key-points}
-- A good prompt states the task, the context, the details and the format.
+- A good prompt names a role, the task, the context and the format.
 - A persona and a tone shape the style of the answer, and do not add real expertise.
 - Ask for an output format so that the answer is easy to use.
 - Constraints such as a length limit focus the result.

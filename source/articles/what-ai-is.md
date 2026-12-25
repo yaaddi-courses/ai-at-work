@@ -1,12 +1,12 @@
 # What AI is: from rules to learning to language models
 
-**Covers:** Artificial intelligence, AI, Machine learning, Generative AI, Large language model, LLM, Training data
+**Covers:** Artificial intelligence, AI, Machine learning, Generative AI, Large language model, LLM, Training data, model, deep learning, models, neural network
 
 ## A tool you can understand {#overview}
 Many people use AI every day without a clear picture of what it is. That is understandable, because the term covers a lot of ground, from the spam filter in your email to the chatbot that writes essays. A rough but accurate picture helps you use these tools well and trust them the right amount. In this article we will build that picture in steps, starting from the broadest idea and ending with the thing most people mean today when they say "AI".
 
 ## Artificial intelligence {#artificial-intelligence}
-Start with the widest idea. Artificial intelligence is computer software that does tasks we usually expect a human mind to do, such as understanding speech, recognizing faces in photos, translating, recommending a film or making a decision. The term was coined in 1956 at a summer workshop at Dartmouth College in the United States.
+Start with the widest idea. Artificial intelligence is computer software that does tasks we usually expect a human mind to do, such as understanding speech, recognizing faces in photos, translating, recommending a film or making a decision. The term was coined in a 1955 proposal for a summer workshop, held in 1956 at Dartmouth College in the United States.
 
 The word "intelligence" can mislead. These systems do not think the way people do, and they have no understanding or intentions. They are tools that are very good at specific kinds of tasks.
 
@@ -33,6 +33,12 @@ A large language model is a machine-learning system trained on a huge amount of 
 
 ## LLM {#llm}
 LLM is the short form of large language model. You will see it in news, product pages and conversations: "this app uses an LLM". It means the same thing.
+
+## Model {#model}
+The model is the engine, and the app or website around it is the car. One product can offer several models, for example a fast one and a more careful one. When an answer is weak, it is worth checking which model you are using before you blame your prompt.
+
+## Deep learning {#deep-learning}
+A neural network is a large set of adjustable numbers arranged in layers, and training tunes those numbers from examples. You do not need the maths to use these tools. It is enough to know that nobody writes their rules by hand, which is why they can surprise even their makers.
 
 ## A worked example {#example}
 Let's place five everyday tools on the map above.

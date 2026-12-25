@@ -1,6 +1,6 @@
 # When AI gets it wrong: flattery, inventions and bias
 
-**Covers:** Sycophancy, Hallucination, Primary source, Citation, Grounding, Algorithmic bias, Human in the loop
+**Covers:** Sycophancy, Hallucination, Primary source, Citation, Grounding, Algorithmic bias, Human in the loop, web search, bias, leading question
 
 ## Confident and wrong {#overview}
 AI tools make several kinds of mistakes, and their polished style hides them. Some mistakes come from the tool agreeing with you too easily. Some are facts it invents. Some are unfairness it picked up from the data it learned from. Knowing the types, and how to protect yourself, is the most important part of using AI at work.
@@ -31,6 +31,11 @@ Bias can appear in the tool's answers, in images, in rankings and in decisions a
 
 ## Human in the loop {#human-in-the-loop}
 The best protection against all of these is a person who reviews and approves what the AI produces before it is used, instead of trusting it blindly. That practice is called human in the loop. The more serious the consequences, such as health, money, legal matters, hiring or safety, the more important the review. The human must have the time, the knowledge and the authority to say no. A rubber stamp is not a review.
+
+Sometimes the better choice is not to use AI at all. Do not let it make decisions that seriously affect people, such as firing, hiring or medical care. Do the task without it when you cannot check the answer, or when you may not share the data it would need.
+
+## Web search {#web-search}
+With web search on, a chatbot can read current pages and often shows links to them. That helps with prices, news and rules that change. It does not make the answer correct: the tool can pick a weak page or misread a good one, so open the link for anything that matters.
 
 ## A worked example {#example}
 You ask a chatbot for the number of days of annual leave required by law in your country, and for a source. Let's walk through it.
